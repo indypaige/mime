@@ -1,0 +1,55 @@
+cabal-version: 1.12
+
+-- This file has been generated from package.yaml by hpack version 0.38.3.
+--
+-- see: https://github.com/sol/hpack
+
+name:           mime
+version:        0.0.0
+build-type:     Simple
+
+library
+  exposed-modules:
+      Data.Mime
+  hs-source-dirs:
+      src
+  default-extensions:
+      GeneralizedNewtypeDeriving
+      UndecidableSuperClasses
+      TypeFamilyDependencies
+      FunctionalDependencies
+      MultiParamTypeClasses
+      UndecidableInstances
+      AllowAmbiguousTypes
+      ScopedTypeVariables
+      StandaloneDeriving
+      DerivingStrategies
+      OverloadedStrings
+      FlexibleInstances
+      TypeApplications
+      FlexibleContexts
+      RecordWildCards
+      PatternSynonyms
+      ConstraintKinds
+      TemplateHaskell
+      BlockArguments
+      KindSignatures
+      NamedFieldPuns
+      DeriveFunctor
+      TypeOperators
+      DeriveGeneric
+      TupleSections
+      ViewPatterns
+      TypeFamilies
+      LambdaCase
+      RankNTypes
+      PolyKinds
+      DataKinds
+      Arrows
+      GADTs
+  build-depends:
+      IParse
+    , base
+    , bytestring
+    , text
+  default-language: Haskell2010
