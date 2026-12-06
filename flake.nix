@@ -9,7 +9,7 @@
     flake-utils.lib.eachDefaultSystem (system: {
       packages.default = qik.lib.${system}.haskell.mk {
         sourceOverrides = {
-          IParse = IParse.packages.${system}.default;
+          IParse = IParse.outPath;
         };
 
         name            = "mime";
